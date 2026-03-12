@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "SF Pro Display", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", monospace;
+
+  /* Postmodern palette - dark with electric accents */
+  --color-surface-0: #0a0a0b;
+  --color-surface-1: #111113;
+  --color-surface-2: #1a1a1e;
+  --color-surface-3: #242429;
+  --color-border: #2a2a30;
+  --color-border-active: #3a3a44;
+
+  --color-text-primary: #f0f0f2;
+  --color-text-secondary: #8a8a96;
+  --color-text-tertiary: #5a5a66;
+
+  /* Electric accent - shifted warm */
+  --color-accent: #ff6b35;
+  --color-accent-muted: #ff6b3520;
+  --color-accent-hover: #ff8555;
+
+  /* Phase colors */
+  --color-phase-gather: #6366f1;
+  --color-phase-decompose: #f59e0b;
+  --color-phase-spec: #10b981;
+  --color-phase-build: #ff6b35;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-surface-0);
+    color: var(--color-text-primary);
+  }
+}
